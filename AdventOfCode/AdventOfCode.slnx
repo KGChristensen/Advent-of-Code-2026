@@ -3,5 +3,6 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Day01DustyShed1/Day01DustyShed1.vcxproj" />
+  <Project Path="Day01DustyShed1/Day01DustyShed1.vcxproj" Id="78782a98-bc5f-460e-a45c-410613820321" />
+  <Project Path="Day01DustyShed2/Day01DustyShed2.vcxproj" Id="936c1931-2509-460b-a4f5-850fb925f8a0" />
 </Solution>
