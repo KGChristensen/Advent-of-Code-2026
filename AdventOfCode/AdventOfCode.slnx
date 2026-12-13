@@ -12,4 +12,5 @@
   <Project Path="Day04PerilousPier1/Day04PerilousPier1.vcxproj" Id="d03b65ae-efd6-4282-8f2d-ad8f77431912" />
   <Project Path="Day04PerilousPier2/Day04PerilousPier2.vcxproj" Id="af077656-cf37-4f42-b6e1-38017e649ca6" />
   <Project Path="Day05RhythmicFactory1/Day05RhythmicFactory1.vcxproj" Id="5aff4f8c-1766-47c2-9c7b-a7870387720d" />
+  <Project Path="Day05RhythmicFactory2/Day05RhythmicFactory2.vcxproj" Id="9af45505-ff15-4765-9ac7-9d855c5a3ab4" />
 </Solution>
